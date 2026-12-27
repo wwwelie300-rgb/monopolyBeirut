@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MONOPOLY BEIRUT"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#FF2828" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="2 or 3 Players"
+        android:textSize="16sp"
+        android:layout_marginBottom="30dp" />
+
+    <EditText
+        android:id="@+id/Player1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Player 1"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/Player2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Player 2"
+        android:inputType="text"
+        android:layout_marginTop="12dp" />
+
+    <EditText
+        android:id="@+id/Player3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Player 3"
+        android:inputType="text"
+        android:layout_marginTop="12dp" />
+
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="START GAME"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#FF2828" />
+
+</LinearLayout>

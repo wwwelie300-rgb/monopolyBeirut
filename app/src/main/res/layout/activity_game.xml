@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="8dp"
+    android:background="#F5F5F5">
+
+    <TextView
+        android:id="@+id/Turn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="TURN: "
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:background="#FFFFFF"
+        android:padding="8dp" />
+
+    <TextView
+        android:id="@+id/Info"
+        android:layout_width="match_parent"
+        android:layout_height="85dp"
+        android:text=""
+        android:textSize="12sp"
+        android:maxLines="4"
+        android:layout_marginTop="6dp"
+        android:background="#FFF3E0"
+        android:padding="8dp" />
+
+    <GridLayout
+        android:id="@+id/gridBoard"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="6"
+        android:rowCount="6"
+        android:background="#000000"
+        android:padding="2dp"
+        android:layout_marginTop="8dp" />
+
+    <Button
+        android:id="@+id/btnRoll"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ROLL DICE \uD83C\uDFB2"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#2E7D32" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="10dp">
+
+        <Button
+            android:id="@+id/btnBuy"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="BUY"
+            android:backgroundTint="#1565C0" />
+
+        <Button
+            android:id="@+id/btnSell"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="SELL"
+            android:layout_marginStart="8dp"
+            android:backgroundTint="#EF6C00" />
+    </LinearLayout>
+
+</LinearLayout>
